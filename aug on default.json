@@ -1,0 +1,13 @@
+{
+  "replacement_rules": [
+    {
+      "name": "asset replace",
+      "replace_ids": [
+        17160682738
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/skbiidirizzzzzzz/asset-replacement/main/aug%20on%20default"
+    }
+  ]
+}
